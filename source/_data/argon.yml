@@ -39,6 +39,7 @@ leftbar_author_links: # 侧栏作者链接列表
   bilibili: https://space.bilibili.com/1743225687
 leftbar_friend_links: # 侧栏友链列表
   ModCxBlog: http://modcxblog.cn/
+  大肥鱼的小屋: http://49.233.88.183/
 show_headindex_number: true # 侧栏文章目录是否显示章节编号
 
 # 文章
